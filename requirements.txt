@@ -1,0 +1,5 @@
+ftfy
+regex
+scikit-learn
+prettytable
+numpy==1.26.3
